@@ -1,0 +1,37 @@
+.formContainer {
+  width: 400px;
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.formElement {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.formElement input,
+.formElement textarea {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  outline: none;
+}
+
+.formButton {
+  padding: 12px;
+  border: none;
+  background: black;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.formButton:hover {
+  background: #333;
+}

@@ -1,0 +1,98 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    overflow-x: hidden;
+    background: linear-gradient(135deg, #141e30, #243b55);
+}
+
+.formContainer{
+    width: 420px;
+    margin: auto;
+    background: rgba(255,255,255,0.08);
+    backdrop-filter: blur(10px);
+    padding: 35px;
+    border-radius: 20px;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.3);
+    color: white;
+    animation: fadeIn 0.6s ease;
+}
+
+.formContainer h2{
+    text-align: center;
+    margin-bottom: 25px;
+    font-size: 28px;
+    line-height: 1.4;
+}
+
+.formElement{
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+}
+
+.formElement label{
+    margin-bottom: 8px;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.formElement input,
+.formElement textarea{
+    padding: 14px;
+    border: none;
+    outline: none;
+    border-radius: 12px;
+    background: rgba(255,255,255,0.15);
+    color: white;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.formElement input::placeholder,
+.formElement textarea::placeholder{
+    color: rgba(255,255,255,0.7);
+}
+
+.formElement input:focus,
+.formElement textarea:focus{
+    background: rgba(255,255,255,0.25);
+    transform: scale(1.02);
+}
+
+.formButton{
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 12px;
+    background: linear-gradient(135deg, #00c6ff, #0072ff);
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.formButton:hover{
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0,114,255,0.4);
+}
+
+.formButton:active{
+    transform: scale(0.98);
+}
+
+@keyframes fadeIn{
+    from{
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
